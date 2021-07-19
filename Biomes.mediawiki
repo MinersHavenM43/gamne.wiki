@@ -1,0 +1,6 @@
+This is a list of biomes, and links to their pages.
+== List ==
+* [https://github.com/MinersHavenM43/gamne/wiki/Forest Forest]: The starting biome, which has many trees.
+
+* [https://github.com/MinersHavenM43/gamne/wiki/Plains Plains]: A biome with very little trees. 
+
